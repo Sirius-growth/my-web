@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Sirius | 个人网站</title>
+
+    <script>
+      // Tailwind CDN + 颜色定制：不需要本地安装任何环境
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              deepBlue: "#071023",
+              starlight: "#F5F7FF",
+              sirius: "#5AD7FF",
+            },
+            boxShadow: {
+              glow: "0 0 0 1px rgba(90,215,255,0.15), 0 14px 50px rgba(0,0,0,0.45)",
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="min-h-screen text-starlight selection:bg-sirius/30 selection:text-starlight">
+    <!-- 背景：深邃蓝 + 星光晕染 -->
+    <div
+      aria-hidden="true"
+      class="fixed inset-0 -z-10"
+      style="
+        background:
+          radial-gradient(900px 500px at 20% 10%, rgba(90,215,255,0.22), transparent 55%),
+          radial-gradient(700px 420px at 75% 25%, rgba(245,247,255,0.10), transparent 60%),
+          radial-gradient(900px 600px at 50% 110%, rgba(90,215,255,0.12), transparent 55%),
+          linear-gradient(180deg, #071023 0%, #040712 100%);
+      "
+    ></div>
+
+    <!-- 轻量星点叠层（纯 CSS，不依赖外部图片） -->
+    <div aria-hidden="true" class="fixed inset-0 -z-10 opacity-60" style="background-image: radial-gradient(rgba(245,247,255,0.14) 1px, transparent 1px); background-size: 22px 22px; background-position: 10px 12px; mask-image: radial-gradient(circle at 50% 0%, black 0%, transparent 72%);"></div>
+
+    <div class="mx-auto max-w-5xl px-4 sm:px-6 py-10 sm:py-14">
+      <!-- 顶部 -->
+      <header class="flex items-center justify-between gap-4">
+        <div class="min-w-0">
+          <div class="flex items-center gap-3">
+            <div class="h-10 w-10 rounded-2xl bg-white/5 ring-1 ring-white/10 flex items-center justify-center shadow-glow">
+              <span class="text-sirius text-xl font-semibold" aria-hidden="true">★</span>
+            </div>
+            <div class="min-w-0">
+              <p class="text-xs sm:text-sm text-starlight/70">Sirius / 个人主页</p>
+              <h1 class="text-lg sm:text-xl font-semibold tracking-tight truncate">
+                Sirius（Sisi）
+              </h1>
+            </div>
+          </div>
+        </div>
+
+        <div class="hidden sm:flex items-center gap-2">
+          <span class="text-xs text-starlight/60 ring-1 ring-white/10 rounded-full px-3 py-1 bg-white/5">30+ 极简高级感</span>
+          <span class="text-xs text-starlight/60 ring-1 ring-white/10 rounded-full px-3 py-1 bg-white/5">深邃蓝 + 星光白</span>
+        </div>
+      </header>
+
+      <!-- Hero：我是谁 -->
+      <section class="mt-10 sm:mt-12">
+        <div class="rounded-3xl border border-white/10 bg-white/5 backdrop-blur p-6 sm:p-8 shadow-glow">
+          <div class="flex flex-col lg:flex-row lg:items-start gap-6 lg:gap-10">
+            <div class="flex-1">
+              <p class="text-xs sm:text-sm text-starlight/70 tracking-wide">我是谁</p>
+              <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+                3年海外营销 + 3年私域实战，<span class="text-sirius">AI 探索者</span>。
+              </h2>
+              <p class="mt-4 text-starlight/75 leading-relaxed text-base sm:text-lg">
+                我关注“可落地的增长方法”与“更高效的内容生产”。用极简的方式整理经验，用 AI 把灵感变成流程。
+              </p>
+              <div class="mt-6 flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full bg-white/5 ring-1 ring-white/10 text-sm text-starlight/80">海外营销</span>
+                <span class="px-3 py-1 rounded-full bg-white/5 ring-1 ring-white/10 text-sm text-starlight/80">私域增长</span>
+                <span class="px-3 py-1 rounded-full bg-white/5 ring-1 ring-white/10 text-sm text-starlight/80">AI 工作流</span>
+              </div>
+            </div>
+
+            <div class="lg:w-[320px] flex-shrink-0">
+              <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-5">
+                <p class="text-sm text-starlight/70">当前专注</p>
+                <ul class="mt-3 space-y-3">
+                  <li class="flex items-start gap-3">
+                    <span class="mt-0.5 h-2.5 w-2.5 rounded-full bg-sirius/80" aria-hidden="true"></span>
+                    <div>
+                      <p class="font-medium text-starlight">增长笔记体系化</p>
+                      <p class="text-sm text-starlight/70">把“经验”变成“可复用模板”。</p>
+                    </div>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <span class="mt-0.5 h-2.5 w-2.5 rounded-full bg-sirius/80" aria-hidden="true"></span>
+                    <div>
+                      <p class="font-medium text-starlight">AI 提效与内容生成</p>
+                      <p class="text-sm text-starlight/70">从提示词到可验证流程。</p>
+                    </div>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <span class="mt-0.5 h-2.5 w-2.5 rounded-full bg-sirius/80" aria-hidden="true"></span>
+                    <div>
+                      <p class="font-medium text-starlight">极简表达</p>
+                      <p class="text-sm text-starlight/70">少即是多，留给真正重要的。</p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+              <p class="mt-4 text-xs sm:text-sm text-starlight/55">
+                小提示：你可以把这里的文字替换成你自己的故事。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 增长笔记 -->
+      <section class="mt-10 sm:mt-14">
+        <div class="flex items-end justify-between gap-4">
+          <div>
+            <p class="text-xs sm:text-sm text-starlight/70 tracking-wide">增长笔记</p>
+            <h3 class="mt-2 text-xl sm:text-2xl font-semibold tracking-tight">3 条带“星光”风格的经验卡片</h3>
+          </div>
+          <p class="hidden sm:block text-sm text-starlight/60">
+            图片为内置示意（无需下载资源）
+          </p>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+          <article class="group overflow-hidden rounded-2xl border border-white/10 bg-white/5 backdrop-blur p-4 sm:p-5 hover:border-sirius/30 transition">
+            <div class="h-28 sm:h-32 rounded-xl bg-white/5 ring-1 ring-white/10 overflow-hidden">
+              <img data-illustration="note-1" alt="增长笔记示意图 1" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+            </div>
+            <h4 class="mt-4 font-semibold">海外营销：定位先行</h4>
+            <p class="mt-2 text-sm text-starlight/70 leading-relaxed">
+              先把人群与场景对齐，再谈渠道与转化。用“清晰的假设”换效率。
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="text-xs px-2.5 py-1 rounded-full bg-white/5 ring-1 ring-white/10 text-starlight/75">定位</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-white/5 ring-1 ring-white/10 text-starlight/75">渠道策略</span>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-2xl border border-white/10 bg-white/5 backdrop-blur p-4 sm:p-5 hover:border-sirius/30 transition">
+            <div class="h-28 sm:h-32 rounded-xl bg-white/5 ring-1 ring-white/10 overflow-hidden">
+              <img data-illustration="note-2" alt="增长笔记示意图 2" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+            </div>
+            <h4 class="mt-4 font-semibold">私域实战：内容有节奏</h4>
+            <p class="mt-2 text-sm text-starlight/70 leading-relaxed">
+              把“想法”拆成“系列”。让用户在连续体验里形成信任，而不是一次成交。
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="text-xs px-2.5 py-1 rounded-full bg-white/5 ring-1 ring-white/10 text-starlight/75">私域运营</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-white/5 ring-1 ring-white/10 text-starlight/75">内容体系</span>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-2xl border border-white/10 bg-white/5 backdrop-blur p-4 sm:p-5 hover:border-sirius/30 transition">
+            <div class="h-28 sm:h-32 rounded-xl bg-white/5 ring-1 ring-white/10 overflow-hidden">
+              <img data-illustration="note-3" alt="增长笔记示意图 3" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+            </div>
+            <h4 class="mt-4 font-semibold">AI 探索：提示词=流程</h4>
+            <p class="mt-2 text-sm text-starlight/70 leading-relaxed">
+              不追求“灵感爆发”，而是让每一步可验证：输入、约束、输出与迭代。
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="text-xs px-2.5 py-1 rounded-full bg-white/5 ring-1 ring-white/10 text-starlight/75">Prompt 工程</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-white/5 ring-1 ring-white/10 text-starlight/75">迭代机制</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- AI 工具 -->
+      <section class="mt-10 sm:mt-14 pb-10">
+        <div class="flex items-end justify-between gap-4">
+          <div>
+            <p class="text-xs sm:text-sm text-starlight/70 tracking-wide">AI 工具</p>
+            <h3 class="mt-2 text-xl sm:text-2xl font-semibold tracking-tight">常用 Prompt（可一键复制）</h3>
+          </div>
+          <p class="hidden sm:block text-sm text-starlight/60">适合内容、文案与增长分析</p>
+        </div>
+
+        <div class="mt-6 space-y-4">
+          <div class="rounded-2xl border border-white/10 bg-white/5 backdrop-blur p-4 sm:p-5">
+            <div class="flex items-start gap-3">
+              <div class="mt-0.5 h-9 w-9 rounded-xl bg-white/5 ring-1 ring-white/10 flex items-center justify-center">
+                <span class="text-sirius font-semibold" aria-hidden="true">1</span>
+              </div>
+              <div class="flex-1 min-w-0">
+                <p class="text-sm font-semibold">把一段内容改成高转化社媒文案</p>
+                <pre class="mt-3 rounded-xl bg-deepBlue/40 ring-1 ring-white/10 p-3 overflow-auto text-sm leading-relaxed"><code data-prompt="prompt-1">你是一名资深增长文案策划。请把下面内容改写成一条适合「小红书/公众号」的高转化文案：
+1) 先输出一句强钩子（不超过18字）
+2) 再给3个分段小标题
+3) 正文写成“短句 + 重点加粗”
+4) 结尾给出一个行动引导（不超过20字）
+约束：保持专业但不晦涩；避免夸张、虚假承诺。
+
+【内容】{{在这里粘贴原文}}</code></pre>
+              </div>
+              <button
+                type="button"
+                class="shrink-0 mt-1 rounded-xl bg-white/5 ring-1 ring-white/10 hover:ring-sirius/40 active:scale-[0.99] transition px-3 py-2 text-sm text-starlight/85"
+                data-copy="prompt-1"
+              >
+                复制
+              </button>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 backdrop-blur p-4 sm:p-5">
+            <div class="flex items-start gap-3">
+              <div class="mt-0.5 h-9 w-9 rounded-xl bg-white/5 ring-1 ring-white/10 flex items-center justify-center">
+                <span class="text-sirius font-semibold" aria-hidden="true">2</span>
+              </div>
+              <div class="flex-1 min-w-0">
+                <p class="text-sm font-semibold">把用户问题拆成可执行的内容选题</p>
+                <pre class="mt-3 rounded-xl bg-deepBlue/40 ring-1 ring-white/10 p-3 overflow-auto text-sm leading-relaxed"><code data-prompt="prompt-2">你是一名内容增长策略师。基于“用户提出的问题”，生成一周内容选题，并给出每条内容的结构。
+输入问题后请输出：
+1) 受众画像（3点）
+2) 用户的隐性需求（5点）
+3) 7条选题，每条包含：标题 + 目标 + 内容结构（5段）
+约束：每条选题要可落地、可写、可验证。
+
+【用户问题】{{在这里粘贴问题}}</code></pre>
+              </div>
+              <button
+                type="button"
+                class="shrink-0 mt-1 rounded-xl bg-white/5 ring-1 ring-white/10 hover:ring-sirius/40 active:scale-[0.99] transition px-3 py-2 text-sm text-starlight/85"
+                data-copy="prompt-2"
+              >
+                复制
+              </button>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 backdrop-blur p-4 sm:p-5">
+            <div class="flex items-start gap-3">
+              <div class="mt-0.5 h-9 w-9 rounded-xl bg-white/5 ring-1 ring-white/10 flex items-center justify-center">
+                <span class="text-sirius font-semibold" aria-hidden="true">3</span>
+              </div>
+              <div class="flex-1 min-w-0">
+                <p class="text-sm font-semibold">做一次“增长复盘”：找瓶颈与下步动作</p>
+                <pre class="mt-3 rounded-xl bg-deepBlue/40 ring-1 ring-white/10 p-3 overflow-auto text-sm leading-relaxed"><code data-prompt="prompt-3">你是一名增长分析教练。请对下面信息做复盘，输出“瓶颈定位 + 下一步实验计划”。
+要求：
+1) 用漏斗视角列出：流量/转化/成交（每项给出2条可能原因）
+2) 选择最可能的1个核心瓶颈，并解释证据
+3) 给出3个实验：每个实验包含假设、执行步骤、衡量指标、预计周期
+约束：不要泛泛而谈；每一步都要能执行。
+
+【数据与现状】{{粘贴你的现状/数据/截图文字}}</code></pre>
+              </div>
+              <button
+                type="button"
+                class="shrink-0 mt-1 rounded-xl bg-white/5 ring-1 ring-white/10 hover:ring-sirius/40 active:scale-[0.99] transition px-3 py-2 text-sm text-starlight/85"
+                data-copy="prompt-3"
+              >
+                复制
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <p class="mt-6 text-xs sm:text-sm text-starlight/55">
+          你可以把这里的 Prompt 继续扩展成 10/20/50 条，并按主题分组。
+        </p>
+      </section>
+
+      <footer class="pt-6 border-t border-white/10">
+        <p class="text-xs sm:text-sm text-starlight/55">
+          © <span id="year"></span> Sirius（Sisi）. 极简、专注、持续迭代。
+        </p>
+      </footer>
+    </div>
+
+    <script>
+      // 让页面“带图片卡片”但不依赖外部资源：运行时把内置 SVG 转成 data URL
+      (function setIllustrations() {
+        const map = {
+          "note-1": `
+            <svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+              <defs>
+                <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="rgba(90,215,255,0.35)"/>
+                  <stop offset="1" stop-color="rgba(245,247,255,0.10)"/>
+                </linearGradient>
+                <radialGradient id="r" cx="30%" cy="20%" r="70%">
+                  <stop offset="0" stop-color="rgba(90,215,255,0.45)"/>
+                  <stop offset="1" stop-color="rgba(0,0,0,0)"/>
+                </radialGradient>
+              </defs>
+              <rect width="900" height="360" fill="#071023"/>
+              <rect width="900" height="360" fill="url(#g)"/>
+              <rect width="900" height="360" fill="url(#r)"/>
+              ${Array.from({ length: 55 })
+                .map((_, i) => {
+                  const x = (i * 37) % 900;
+                  const y = (i * 53) % 260;
+                  const rad = (i % 5) + 0.8;
+                  const o = 0.25 + (i % 7) * 0.06;
+                  return `<circle cx="${x}" cy="${y}" r="${rad}" fill="rgba(245,247,255,${o})"/>`;
+                })
+                .join("")}
+              <path d="M0 280 C 180 240, 310 320, 520 270 C 700 230, 760 250, 900 230 L 900 360 L 0 360 Z" fill="rgba(90,215,255,0.12)"/>
+            </svg>
+          `,
+          "note-2": `
+            <svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+              <defs>
+                <linearGradient id="g" x1="0" y1="1" x2="1" y2="0">
+                  <stop offset="0" stop-color="rgba(90,215,255,0.28)"/>
+                  <stop offset="1" stop-color="rgba(245,247,255,0.08)"/>
+                </linearGradient>
+                <radialGradient id="r" cx="75%" cy="30%" r="65%">
+                  <stop offset="0" stop-color="rgba(245,247,255,0.22)"/>
+                  <stop offset="1" stop-color="rgba(0,0,0,0)"/>
+                </radialGradient>
+              </defs>
+              <rect width="900" height="360" fill="#071023"/>
+              <rect width="900" height="360" fill="url(#g)"/>
+              <rect width="900" height="360" fill="url(#r)"/>
+              ${Array.from({ length: 60 })
+                .map((_, i) => {
+                  const x = (i * 41) % 900;
+                  const y = (i * 29) % 240;
+                  const rad = (i % 6) * 0.9 + 0.7;
+                  const o = 0.18 + (i % 8) * 0.07;
+                  return `<circle cx="${x}" cy="${y}" r="${rad}" fill="rgba(245,247,255,${o})"/>`;
+                })
+                .join("")}
+              <rect x="120" y="120" width="220" height="120" rx="18" fill="rgba(90,215,255,0.10)" stroke="rgba(245,247,255,0.18)"/>
+              <rect x="360" y="155" width="320" height="110" rx="18" fill="rgba(245,247,255,0.06)" stroke="rgba(90,215,255,0.16)"/>
+            </svg>
+          `,
+          "note-3": `
+            <svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+              <defs>
+                <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="rgba(245,247,255,0.12)"/>
+                  <stop offset="1" stop-color="rgba(90,215,255,0.22)"/>
+                </linearGradient>
+                <radialGradient id="r" cx="45%" cy="15%" r="70%">
+                  <stop offset="0" stop-color="rgba(90,215,255,0.40)"/>
+                  <stop offset="1" stop-color="rgba(0,0,0,0)"/>
+                </radialGradient>
+              </defs>
+              <rect width="900" height="360" fill="#071023"/>
+              <rect width="900" height="360" fill="url(#g)"/>
+              <rect width="900" height="360" fill="url(#r)"/>
+              ${Array.from({ length: 65 })
+                .map((_, i) => {
+                  const x = (i * 33) % 900;
+                  const y = (i * 47) % 270;
+                  const rad = (i % 5) + 0.6;
+                  const o = 0.20 + (i % 9) * 0.05;
+                  return `<circle cx="${x}" cy="${y}" r="${rad}" fill="rgba(245,247,255,${o})"/>`;
+                })
+                .join("")}
+              <g opacity="0.9">
+                <path d="M120 260 L260 160 L400 220 L540 120 L700 190" fill="none" stroke="rgba(90,215,255,0.55)" stroke-width="3" stroke-linecap="round"/>
+                <path d="M120 260 L260 160 L400 220 L540 120 L700 190" fill="none" stroke="rgba(245,247,255,0.18)" stroke-width="9" stroke-linecap="round" />
+              </g>
+            </svg>
+          `,
+        };
+
+        for (const [key, svg] of Object.entries(map)) {
+          const img = document.querySelector('img[data-illustration="' + key + '"]');
+          if (!img) continue;
+          img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+        }
+      })();
+
+      // Prompt 复制按钮
+      (function initCopyButtons() {
+        const buttons = document.querySelectorAll("[data-copy]");
+        if (!buttons.length) return;
+
+        function setToast(btn, text) {
+          const original = btn.textContent;
+          btn.textContent = text;
+          btn.disabled = true;
+          window.setTimeout(() => {
+            btn.textContent = original;
+            btn.disabled = false;
+          }, 1200);
+        }
+
+        async function copyText(text) {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(text);
+            return;
+          }
+          // 回退：创建临时 textarea
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.left = "-9999px";
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+        }
+
+        buttons.forEach((btn) => {
+          btn.addEventListener("click", async () => {
+            const promptId = btn.getAttribute("data-copy");
+            const code = document.querySelector('code[data-prompt="' + promptId + '"]');
+            const text = code ? code.textContent : "";
+            if (!text) return;
+            try {
+              await copyText(text);
+              setToast(btn, "已复制");
+            } catch (e) {
+              setToast(btn, "复制失败");
+            }
+          });
+        });
+      })();
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+
