@@ -4,6 +4,1832 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light" />
+    <title>Sirius | Personal Space</title>
+
+    <script>
+      // Tailwind CDN + pastel 调色板（淡色极简）
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              deepBlue: "#071023",
+              sirius: "#5AD7FF",
+              pastelGreen: "#F0FDF4",
+              pastelPurple: "#FAF5FF",
+              pastelYellow: "#FEFCE8",
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      .lang-en.hidden,
+      .lang-zh.hidden {
+        display: none;
+      }
+    </style>
+  </head>
+
+  <body class="min-h-screen bg-white text-deepBlue selection:bg-sirius/20 selection:text-deepBlue">
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-40 border-b border-deepBlue/10 bg-white/80 backdrop-blur">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+        <a href="#home" class="flex items-center gap-2 min-w-0">
+          <span class="h-9 w-9 rounded-2xl bg-sirius/10 ring-1 ring-deepBlue/10 flex items-center justify-center">
+            <span class="text-sirius text-lg font-semibold" aria-hidden="true">★</span>
+          </span>
+          <span class="min-w-0">
+            <span class="block text-sm font-semibold truncate">Sirius</span>
+            <span class="block text-xs text-deepBlue/60 leading-tight">
+              <span class="lang-zh">个人主页</span>
+              <span class="lang-en hidden">Personal Space</span>
+            </span>
+          </span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 text-xs font-semibold tracking-wide uppercase">
+          <a href="#home" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">首页</span>
+            <span class="lang-en hidden">HOME</span>
+          </a>
+          <a href="#about" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">关于</span>
+            <span class="lang-en hidden">ABOUT</span>
+          </a>
+          <a href="#growth" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">增长</span>
+            <span class="lang-en hidden">GROWTH</span>
+          </a>
+          <a href="#private-domain" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">私域</span>
+            <span class="lang-en hidden">PRIVATE DOMAIN</span>
+          </a>
+          <a href="#tech" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">技术</span>
+            <span class="lang-en hidden">TECH</span>
+          </a>
+          <a href="#writing" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">写作</span>
+            <span class="lang-en hidden">WRITING</span>
+          </a>
+        </nav>
+
+        <!-- ZH / EN Toggle -->
+        <button
+          id="langToggle"
+          type="button"
+          class="shrink-0 rounded-full border border-deepBlue/15 bg-white px-3 py-1 text-xs font-semibold tracking-wide flex items-center gap-1"
+          aria-label="切换语言"
+        >
+          <span id="langZhLabel" class="lang-zh">ZH</span>
+          <span class="text-deepBlue/40" aria-hidden="true">/</span>
+          <span id="langEnLabel" class="lang-en hidden">EN</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Pastel accent backgrounds -->
+    <div aria-hidden="true" class="fixed inset-0 -z-10 pointer-events-none">
+      <div class="absolute -top-28 -left-28 h-72 w-72 rounded-full bg-pastelGreen/70 blur-3xl"></div>
+      <div class="absolute top-44 -right-24 h-80 w-80 rounded-full bg-pastelPurple/70 blur-3xl"></div>
+      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 h-96 w-[28rem] rounded-full bg-pastelYellow/60 blur-3xl"></div>
+    </div>
+
+    <main class="mx-auto max-w-5xl px-4 sm:px-6 py-10 sm:py-14 space-y-12">
+      <!-- HOME -->
+      <section id="home" class="pt-2">
+        <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-10">
+          <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">
+            <span class="lang-zh">Sirius (个人主页)</span>
+            <span class="lang-en hidden">Sirius (Personal Space)</span>
+          </p>
+
+          <h1 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight leading-tight">
+            <span class="lang-zh">全球增长黑客 & 私域实战家</span>
+            <span class="lang-en hidden">Global Growth Hacker & Private Domain Strategist</span>
+          </h1>
+
+          <p class="mt-4 text-base sm:text-lg text-deepBlue/70 leading-relaxed">
+            <span class="lang-zh">
+              致力于驾驭全渠道流量，通过 AI 驱动与私域闭环实现品牌规模化增长。
+            </span>
+            <span class="lang-en hidden">
+              Dedicated to mastering omni-channel traffic, achieving scalable growth through AI-driven workflows and private domain loops.
+            </span>
+          </p>
+
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="rounded-full border border-deepBlue/10 bg-pastelGreen/50 px-3 py-1 text-xs font-semibold text-deepBlue/80">
+              <span class="lang-zh">AI 驱动</span>
+              <span class="lang-en hidden">AI-driven</span>
+            </span>
+            <span class="rounded-full border border-deepBlue/10 bg-pastelPurple/50 px-3 py-1 text-xs font-semibold text-deepBlue/80">
+              <span class="lang-zh">私域闭环</span>
+              <span class="lang-en hidden">Private-domain loops</span>
+            </span>
+            <span class="rounded-full border border-deepBlue/10 bg-pastelYellow/60 px-3 py-1 text-xs font-semibold text-deepBlue/80">
+              <span class="lang-zh">全渠道增长</span>
+              <span class="lang-en hidden">Omni-channel growth</span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+          <div class="md:col-span-2 rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7">
+            <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">
+              <span class="lang-zh">关于 Sirius</span>
+              <span class="lang-en hidden">About Sirius</span>
+            </h2>
+            <p class="mt-4 text-deepBlue/70 leading-relaxed">
+              <span class="lang-zh">
+                Sirius 专注于把增长假设落成可执行节奏，并用数据反馈持续迭代。
+              </span>
+              <span class="lang-en hidden">
+                Sirius focuses on turning growth hypotheses into executable cadence, then iterating with data feedback.
+              </span>
+            </p>
+          </div>
+
+          <aside class="rounded-3xl border border-deepBlue/10 bg-pastelGreen/40 px-5 sm:px-7 py-7">
+            <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">
+              <span class="lang-zh">关键词</span>
+              <span class="lang-en hidden">Keywords</span>
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">AI</span>
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">Private Domain</span>
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">Growth Ops</span>
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">Messaging</span>
+            </div>
+            <p class="mt-4 text-sm text-deepBlue/65 leading-relaxed">
+              <span class="lang-zh">极简主义，让复杂增长变得可控。</span>
+              <span class="lang-en hidden">Minimalism to make complex growth controllable.</span>
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- GROWTH -->
+      <section id="growth">
+        <div class="flex items-end justify-between gap-4">
+          <div>
+            <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">GROWTH</p>
+            <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+              <span class="lang-zh">经验卡片</span>
+              <span class="lang-en hidden">Experience Cards</span>
+            </h2>
+          </div>
+          <p class="hidden sm:block text-sm text-deepBlue/60">
+            <span class="lang-zh">三个可复用的增长模型。</span>
+            <span class="lang-en hidden">Three reusable growth models.</span>
+          </p>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+          <article class="rounded-3xl border border-deepBlue/10 bg-white overflow-hidden">
+            <div class="h-24 bg-pastelGreen/60 border-b border-deepBlue/10"></div>
+            <div class="p-5 sm:p-6">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">某海外工具 App 从 0 到 1 裂变增长</span>
+                <span class="lang-en hidden">An overseas tool app exploded from 0 to 1</span>
+              </h3>
+            </div>
+          </article>
+          <article class="rounded-3xl border border-deepBlue/10 bg-white overflow-hidden">
+            <div class="h-24 bg-pastelPurple/60 border-b border-deepBlue/10"></div>
+            <div class="p-5 sm:p-6">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">零售巨头百万级用户私域闭环模型</span>
+                <span class="lang-en hidden">A million-user private domain loop for retail</span>
+              </h3>
+            </div>
+          </article>
+          <article class="rounded-3xl border border-deepBlue/10 bg-white overflow-hidden">
+            <div class="h-24 bg-pastelYellow/70 border-b border-deepBlue/10"></div>
+            <div class="p-5 sm:p-6">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">深度随笔：对话行业大咖关于 AI 与增长的思考</span>
+                <span class="lang-en hidden">Deep essays: conversations about AI & growth thinking</span>
+              </h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PRIVATE DOMAIN -->
+      <section id="private-domain">
+        <div class="rounded-3xl border border-deepBlue/10 bg-pastelPurple/25 px-5 sm:px-8 py-7 sm:py-9">
+          <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">PRIVATE DOMAIN</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+            <span class="lang-zh">私域闭环：让流量有回响</span>
+            <span class="lang-en hidden">Private-domain loops: make traffic respond</span>
+          </h2>
+          <p class="mt-4 text-deepBlue/70 leading-relaxed">
+            <span class="lang-zh">
+              通过 AI 驱动的内容节奏与承接链路，把“触达”转化为“持续关系”，最终落到稳定变现。
+            </span>
+            <span class="lang-en hidden">
+              AI-driven content cadence and conversion handoffs turn “touchpoints” into “ongoing relationships”, leading to stable monetization.
+            </span>
+          </p>
+        </div>
+      </section>
+
+      <!-- TECH -->
+      <section id="tech">
+        <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-9">
+          <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">TECH</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+            <span class="lang-zh">AI 驱动的增长工作流</span>
+            <span class="lang-en hidden">AI-driven growth workflows</span>
+          </h2>
+          <p class="mt-4 text-deepBlue/70 leading-relaxed">
+            <span class="lang-zh">
+              用 AI 工具把写作、选题、复盘与迭代拆成可执行步骤，并连接到私域闭环。
+            </span>
+            <span class="lang-en hidden">
+              Use AI tools to turn writing, ideation, retrospectives, and iteration into executable steps—connected to private-domain loops.
+            </span>
+          </p>
+        </div>
+      </section>
+
+      <!-- WRITING -->
+      <section id="writing" class="pb-6">
+        <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-9">
+          <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">WRITING</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+            <span class="lang-zh">深度随笔（示例）</span>
+            <span class="lang-en hidden">Deep essays (example)</span>
+          </h2>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pb-10">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6">
+        <div class="border-t border-deepBlue/10 pt-6 text-xs sm:text-sm text-deepBlue/60 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <p>
+            <span class="lang-zh">© <span id="yearZh"></span> Sirius. 极简、专注、持续迭代。</span>
+            <span class="lang-en hidden">© <span id="yearEn"></span> Sirius. Minimal, focused, continuously iterated.</span>
+          </p>
+          <p>
+            <span class="lang-zh">仅保留 Sirius 名称与虚拟信息。</span>
+            <span class="lang-en hidden">Keeping only the Sirius name and virtual information.</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // 右上角：在 .lang-zh 与 .lang-en 元素之间切换显示（默认中文）
+      (function () {
+        const zhEls = Array.from(document.querySelectorAll(".lang-zh"));
+        const enEls = Array.from(document.querySelectorAll(".lang-en"));
+        const toggle = document.getElementById("langToggle");
+        const yearZh = document.getElementById("yearZh");
+        const yearEn = document.getElementById("yearEn");
+
+        const year = new Date().getFullYear();
+        if (yearZh) yearZh.textContent = String(year);
+        if (yearEn) yearEn.textContent = String(year);
+
+        function setLang(mode) {
+          const isZh = mode === "zh";
+          zhEls.forEach((el) => el.classList.toggle("hidden", !isZh));
+          enEls.forEach((el) => el.classList.toggle("hidden", isZh));
+          const langZhLabel = document.getElementById("langZhLabel");
+          const langEnLabel = document.getElementById("langEnLabel");
+          if (langZhLabel) langZhLabel.classList.toggle("hidden", !isZh);
+          if (langEnLabel) langEnLabel.classList.toggle("hidden", isZh);
+        }
+
+        toggle?.addEventListener("click", () => {
+          const isZhNow = !document.getElementById("langZhLabel").classList.contains("hidden");
+          setLang(isZhNow ? "en" : "zh");
+        });
+
+        setLang("zh");
+      })();
+    </script>
+  </body>
+</html>
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Sirius | Personal Space</title>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              deepBlue: "#071023",
+              sirius: "#5AD7FF",
+              pastelGreen: "#F0FDF4",
+              pastelPurple: "#FAF5FF",
+              pastelYellow: "#FEFCE8",
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .lang-en.hidden,
+      .lang-zh.hidden {
+        display: none;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen bg-white text-deepBlue selection:bg-sirius/20 selection:text-deepBlue">
+    <header class="sticky top-0 z-40 border-b border-deepBlue/10 bg-white/80 backdrop-blur">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+        <a href="#home" class="flex items-center gap-2 min-w-0">
+          <span class="h-9 w-9 rounded-2xl bg-sirius/10 ring-1 ring-deepBlue/10 flex items-center justify-center">
+            <span class="text-sirius text-lg font-semibold" aria-hidden="true">★</span>
+          </span>
+          <span class="min-w-0">
+            <span class="block text-sm font-semibold truncate">Sirius</span>
+            <span class="block text-xs text-deepBlue/60 leading-tight">
+              <span class="lang-zh">个人主页</span>
+              <span class="lang-en hidden">Personal Space</span>
+            </span>
+          </span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 text-xs font-semibold tracking-wide uppercase">
+          <a href="#home" class="hover:text-deepBlue/70 transition"><span class="lang-zh">首页</span><span class="lang-en hidden">HOME</span></a>
+          <a href="#about" class="hover:text-deepBlue/70 transition"><span class="lang-zh">关于</span><span class="lang-en hidden">ABOUT</span></a>
+          <a href="#growth" class="hover:text-deepBlue/70 transition"><span class="lang-zh">增长</span><span class="lang-en hidden">GROWTH</span></a>
+          <a href="#private-domain" class="hover:text-deepBlue/70 transition"><span class="lang-zh">私域</span><span class="lang-en hidden">PRIVATE DOMAIN</span></a>
+          <a href="#tech" class="hover:text-deepBlue/70 transition"><span class="lang-zh">技术</span><span class="lang-en hidden">TECH</span></a>
+          <a href="#writing" class="hover:text-deepBlue/70 transition"><span class="lang-zh">写作</span><span class="lang-en hidden">WRITING</span></a>
+        </nav>
+
+        <button id="langToggle" type="button" class="shrink-0 rounded-full border border-deepBlue/15 bg-white px-3 py-1 text-xs font-semibold tracking-wide flex items-center gap-1" aria-label="切换语言">
+          <span id="langZhLabel" class="lang-zh">ZH</span>
+          <span class="text-deepBlue/40" aria-hidden="true">/</span>
+          <span id="langEnLabel" class="lang-en hidden">EN</span>
+        </button>
+      </div>
+    </header>
+
+    <div aria-hidden="true" class="fixed inset-0 -z-10 pointer-events-none">
+      <div class="absolute -top-28 -left-28 h-72 w-72 rounded-full bg-pastelGreen/70 blur-3xl"></div>
+      <div class="absolute top-44 -right-24 h-80 w-80 rounded-full bg-pastelPurple/70 blur-3xl"></div>
+      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 h-96 w-[28rem] rounded-full bg-pastelYellow/60 blur-3xl"></div>
+    </div>
+
+    <main class="mx-auto max-w-5xl px-4 sm:px-6 py-10 sm:py-14 space-y-12">
+      <section id="home" class="pt-2">
+        <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-10">
+          <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">
+            <span class="lang-zh">Sirius (个人主页)</span>
+            <span class="lang-en hidden">Sirius (Personal Space)</span>
+          </p>
+          <h1 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight leading-tight">
+            <span class="lang-zh">全球增长黑客 & 私域实战家</span>
+            <span class="lang-en hidden">Global Growth Hacker & Private Domain Strategist</span>
+          </h1>
+          <p class="mt-4 text-base sm:text-lg text-deepBlue/70 leading-relaxed">
+            <span class="lang-zh">致力于驾驭全渠道流量，通过 AI 驱动与私域闭环实现品牌规模化增长。</span>
+            <span class="lang-en hidden">Dedicated to mastering omni-channel traffic, achieving scalable growth through AI-driven workflows and private domain loops.</span>
+          </p>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-9">
+          <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">
+            <span class="lang-zh">关于 Sirius</span>
+            <span class="lang-en hidden">About Sirius</span>
+          </h2>
+          <p class="mt-4 text-deepBlue/70 leading-relaxed">
+            <span class="lang-zh">Sirius 专注于把增长假设落成可执行节奏，并用数据反馈持续迭代。</span>
+            <span class="lang-en hidden">Sirius turns growth hypotheses into executable cadence and iterates with data feedback.</span>
+          </p>
+        </div>
+      </section>
+
+      <section id="growth">
+        <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-9">
+          <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">GROWTH</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+            <span class="lang-zh">经验卡片</span>
+            <span class="lang-en hidden">Experience Cards</span>
+          </h2>
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+            <article class="rounded-3xl border border-deepBlue/10 overflow-hidden">
+              <div class="h-24 bg-pastelGreen/60 border-b border-deepBlue/10"></div>
+              <div class="p-5 sm:p-6">
+                <h3 class="text-lg font-semibold tracking-tight">
+                  <span class="lang-zh">某海外工具 App 从 0 到 1 裂变增长</span>
+                  <span class="lang-en hidden">An overseas tool app exploded from 0 to 1</span>
+                </h3>
+              </div>
+            </article>
+            <article class="rounded-3xl border border-deepBlue/10 overflow-hidden">
+              <div class="h-24 bg-pastelPurple/60 border-b border-deepBlue/10"></div>
+              <div class="p-5 sm:p-6">
+                <h3 class="text-lg font-semibold tracking-tight">
+                  <span class="lang-zh">零售巨头百万级用户私域闭环模型</span>
+                  <span class="lang-en hidden">A million-user private domain loop for retail</span>
+                </h3>
+              </div>
+            </article>
+            <article class="rounded-3xl border border-deepBlue/10 overflow-hidden">
+              <div class="h-24 bg-pastelYellow/70 border-b border-deepBlue/10"></div>
+              <div class="p-5 sm:p-6">
+                <h3 class="text-lg font-semibold tracking-tight">
+                  <span class="lang-zh">深度随笔：对话行业大咖关于 AI 与增长的思考</span>
+                  <span class="lang-en hidden">Deep essays: conversations about AI & growth thinking</span>
+                </h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pb-10">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6">
+        <div class="border-t border-deepBlue/10 pt-6 text-xs sm:text-sm text-deepBlue/60 flex items-center justify-between">
+          <span class="lang-zh">© <span id="yearZh"></span> Sirius.</span>
+          <span class="lang-en hidden">© <span id="yearEn"></span> Sirius.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        const zhEls = Array.from(document.querySelectorAll(".lang-zh"));
+        const enEls = Array.from(document.querySelectorAll(".lang-en"));
+        const toggle = document.getElementById("langToggle");
+        const yearZh = document.getElementById("yearZh");
+        const yearEn = document.getElementById("yearEn");
+        const year = new Date().getFullYear();
+        if (yearZh) yearZh.textContent = String(year);
+        if (yearEn) yearEn.textContent = String(year);
+        function setLang(mode) {
+          const isZh = mode === "zh";
+          zhEls.forEach((el) => el.classList.toggle("hidden", !isZh));
+          enEls.forEach((el) => el.classList.toggle("hidden", isZh));
+          const langZhLabel = document.getElementById("langZhLabel");
+          const langEnLabel = document.getElementById("langEnLabel");
+          if (langZhLabel) langZhLabel.classList.toggle("hidden", !isZh);
+          if (langEnLabel) langEnLabel.classList.toggle("hidden", isZh);
+        }
+        toggle?.addEventListener("click", () => {
+          const isZhNow = !document.getElementById("langZhLabel").classList.contains("hidden");
+          setLang(isZhNow ? "en" : "zh");
+        });
+        setLang("zh");
+      })();
+    </script>
+  </body>
+</html>
+<!--
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Sirius | Personal Space</title>
+
+    <script>
+      // Tailwind CDN + pastel 调色板（淡色极简）
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              deepBlue: "#071023",
+              sirius: "#5AD7FF",
+              pastelGreen: "#F0FDF4",
+              pastelPurple: "#FAF5FF",
+              pastelYellow: "#FEFCE8",
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      /* 基于 JS 的 hidden 切换 */
+      .lang-en.hidden,
+      .lang-zh.hidden {
+        display: none;
+      }
+    </style>
+  </head>
+
+  <body class="min-h-screen bg-white text-deepBlue selection:bg-sirius/20 selection:text-deepBlue">
+    <header class="sticky top-0 z-40 border-b border-deepBlue/10 bg-white/80 backdrop-blur">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+        <a href="#home" class="flex items-center gap-2 min-w-0">
+          <span class="h-9 w-9 rounded-2xl bg-sirius/10 ring-1 ring-deepBlue/10 flex items-center justify-center">
+            <span class="text-sirius text-lg font-semibold" aria-hidden="true">★</span>
+          </span>
+          <span class="min-w-0">
+            <span class="block text-sm font-semibold truncate">Sirius</span>
+            <span class="block text-xs text-deepBlue/60 leading-tight">
+              <span class="lang-zh">个人主页</span>
+              <span class="lang-en hidden">Personal Space</span>
+            </span>
+          </span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 text-xs font-semibold tracking-wide uppercase">
+          <a href="#home" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">首页</span>
+            <span class="lang-en hidden">HOME</span>
+          </a>
+          <a href="#about" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">关于</span>
+            <span class="lang-en hidden">ABOUT</span>
+          </a>
+          <a href="#growth" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">增长</span>
+            <span class="lang-en hidden">GROWTH</span>
+          </a>
+          <a href="#private-domain" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">私域</span>
+            <span class="lang-en hidden">PRIVATE DOMAIN</span>
+          </a>
+          <a href="#tech" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">技术</span>
+            <span class="lang-en hidden">TECH</span>
+          </a>
+          <a href="#writing" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">写作</span>
+            <span class="lang-en hidden">WRITING</span>
+          </a>
+        </nav>
+
+        <button
+          id="langToggle"
+          type="button"
+          class="shrink-0 rounded-full border border-deepBlue/15 bg-white px-3 py-1 text-xs font-semibold tracking-wide flex items-center gap-1"
+          aria-label="切换语言"
+        >
+          <span id="langZhLabel" class="lang-zh">ZH</span>
+          <span class="text-deepBlue/40" aria-hidden="true">/</span>
+          <span id="langEnLabel" class="lang-en hidden">EN</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 淡色块：极简强调层次（无重阴影） -->
+    <div aria-hidden="true" class="fixed inset-0 -z-10 pointer-events-none">
+      <div class="absolute -top-28 -left-28 h-72 w-72 rounded-full bg-pastelGreen/70 blur-3xl"></div>
+      <div class="absolute top-44 -right-24 h-80 w-80 rounded-full bg-pastelPurple/70 blur-3xl"></div>
+      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 h-96 w-[28rem] rounded-full bg-pastelYellow/60 blur-3xl"></div>
+    </div>
+
+    <main class="mx-auto max-w-5xl px-4 sm:px-6 py-10 sm:py-14 space-y-12">
+      <!-- HOME -->
+      <section id="home" class="pt-2">
+        <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-10">
+          <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">
+            <span class="lang-zh">Sirius (个人主页)</span>
+            <span class="lang-en hidden">Sirius (Personal Space)</span>
+          </p>
+
+          <h1 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight leading-tight">
+            <span class="lang-zh">全球增长黑客 & 私域实战家</span>
+            <span class="lang-en hidden">Global Growth Hacker & Private Domain Strategist</span>
+          </h1>
+
+          <p class="mt-4 text-base sm:text-lg text-deepBlue/70 leading-relaxed">
+            <span class="lang-zh">
+              致力于驾驭全渠道流量，通过 AI 驱动与私域闭环实现品牌规模化增长。
+            </span>
+            <span class="lang-en hidden">
+              Dedicated to mastering omni-channel traffic, achieving scalable growth through AI-driven workflows and private domain loops.
+            </span>
+          </p>
+
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="rounded-full border border-deepBlue/10 bg-pastelGreen/50 px-3 py-1 text-xs font-semibold text-deepBlue/80">
+              <span class="lang-zh">AI 驱动</span>
+              <span class="lang-en hidden">AI-driven</span>
+            </span>
+            <span class="rounded-full border border-deepBlue/10 bg-pastelPurple/50 px-3 py-1 text-xs font-semibold text-deepBlue/80">
+              <span class="lang-zh">私域闭环</span>
+              <span class="lang-en hidden">Private-domain loops</span>
+            </span>
+            <span class="rounded-full border border-deepBlue/10 bg-pastelYellow/60 px-3 py-1 text-xs font-semibold text-deepBlue/80">
+              <span class="lang-zh">全渠道增长</span>
+              <span class="lang-en hidden">Omni-channel growth</span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+          <div class="md:col-span-2 rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7">
+            <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">
+              <span class="lang-zh">关于 Sirius</span>
+              <span class="lang-en hidden">About Sirius</span>
+            </h2>
+            <p class="mt-4 text-deepBlue/70 leading-relaxed">
+              <span class="lang-zh">
+                Sirius 专注于驾驭全渠道流量，通过 AI 驱动与私域闭环实现品牌规模化增长。
+              </span>
+              <span class="lang-en hidden">
+                Sirius focuses on mastering omni-channel traffic through AI-driven workflows and private domain loops for scalable growth.
+              </span>
+            </p>
+            <p class="mt-3 text-deepBlue/70 leading-relaxed">
+              <span class="lang-zh">
+                经验来自多场景的策略拆解与验证：把增长假设落成可执行节奏，再用数据反馈持续迭代。
+              </span>
+              <span class="lang-en hidden">
+                Experience comes from decomposing and validating strategies across scenarios: turn growth hypotheses into executable cadence, then iterate with data feedback.
+              </span>
+            </p>
+          </div>
+
+          <aside class="rounded-3xl border border-deepBlue/10 bg-pastelGreen/40 px-5 sm:px-7 py-7">
+            <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">
+              <span class="lang-zh">标签</span>
+              <span class="lang-en hidden">Tags</span>
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">AI</span>
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">Private Domain</span>
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">Growth Ops</span>
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">Messaging</span>
+            </div>
+            <p class="mt-4 text-sm text-deepBlue/65 leading-relaxed">
+              <span class="lang-zh">极简框架让复杂增长变得可控。</span>
+              <span class="lang-en hidden">Minimal frameworks that make complex growth controllable.</span>
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- GROWTH / Experience Cards -->
+      <section id="growth">
+        <div class="flex items-end justify-between gap-4">
+          <div>
+            <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">GROWTH</p>
+            <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+              <span class="lang-zh">经验卡片</span>
+              <span class="lang-en hidden">Experience Cards</span>
+            </h2>
+          </div>
+          <p class="hidden sm:block text-sm text-deepBlue/60">
+            <span class="lang-zh">三个可复用的增长模型。</span>
+            <span class="lang-en hidden">Three reusable growth models.</span>
+          </p>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+          <article class="rounded-3xl border border-deepBlue/10 bg-white overflow-hidden">
+            <div class="h-24 bg-pastelGreen/60 border-b border-deepBlue/10"></div>
+            <div class="p-5 sm:p-6">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">某海外工具 App 从 0 到 1 裂变增长</span>
+                <span class="lang-en hidden">An overseas tool app exploded from 0 to 1</span>
+              </h3>
+              <p class="mt-3 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">从产品协作到裂变节奏的全链路设计。</span>
+                <span class="lang-en hidden">End-to-end design from product collaboration to viral cadence.</span>
+              </p>
+            </div>
+          </article>
+
+          <article class="rounded-3xl border border-deepBlue/10 bg-white overflow-hidden">
+            <div class="h-24 bg-pastelPurple/60 border-b border-deepBlue/10"></div>
+            <div class="p-5 sm:p-6">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">零售巨头百万级用户私域闭环模型</span>
+                <span class="lang-en hidden">A million-user private domain loop for retail</span>
+              </h3>
+              <p class="mt-3 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">让每一次触达都接入下一步转化。</span>
+                <span class="lang-en hidden">Route every touchpoint into the next conversion step.</span>
+              </p>
+            </div>
+          </article>
+
+          <article class="rounded-3xl border border-deepBlue/10 bg-white overflow-hidden">
+            <div class="h-24 bg-pastelYellow/70 border-b border-deepBlue/10"></div>
+            <div class="p-5 sm:p-6">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">深度随笔：对话行业大咖关于 AI 与增长的思考</span>
+                <span class="lang-en hidden">Deep essays: conversations about AI & growth thinking</span>
+              </h3>
+              <p class="mt-3 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">用对话结构化观点，让决策更清晰。</span>
+                <span class="lang-en hidden">Structure insights through dialogue for clearer decisions.</span>
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PRIVATE DOMAIN -->
+      <section id="private-domain">
+        <div class="rounded-3xl border border-deepBlue/10 bg-pastelPurple/25 px-5 sm:px-8 py-7 sm:py-9">
+          <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">PRIVATE DOMAIN</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+            <span class="lang-zh">私域闭环：让流量有回响</span>
+            <span class="lang-en hidden">Private-domain loops: make traffic respond</span>
+          </h2>
+          <p class="mt-4 text-deepBlue/70 leading-relaxed">
+            <span class="lang-zh">
+              通过 AI 驱动的内容节奏与承接链路，把“触达”转化为“持续关系”，最终落到稳定变现。
+            </span>
+            <span class="lang-en hidden">
+              AI-driven content cadence and conversion handoffs turn “touchpoints” into “ongoing relationships”, leading to stable monetization.
+            </span>
+          </p>
+        </div>
+      </section>
+
+      <!-- TECH -->
+      <section id="tech">
+        <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-9">
+          <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">TECH</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+            <span class="lang-zh">AI 驱动的增长工作流</span>
+            <span class="lang-en hidden">AI-driven growth workflows</span>
+          </h2>
+          <p class="mt-4 text-deepBlue/70 leading-relaxed">
+            <span class="lang-zh">
+              用 AI 工具把写作、选题、复盘与迭代拆成可执行步骤，并连接到私域闭环。
+            </span>
+            <span class="lang-en hidden">
+              Use AI tools to turn writing, ideation, retrospectives, and iteration into executable steps—connected to private-domain loops.
+            </span>
+          </p>
+
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+            <div class="rounded-3xl border border-deepBlue/10 bg-pastelGreen/25 p-5">
+              <p class="text-sm font-semibold">
+                <span class="lang-zh">增长人专属标题生成器</span>
+                <span class="lang-en hidden">Growth-oriented title generator</span>
+              </p>
+              <p class="mt-2 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">把主题转成可复制的标题备选。</span>
+                <span class="lang-en hidden">Turn topics into reusable title options.</span>
+              </p>
+            </div>
+            <div class="rounded-3xl border border-deepBlue/10 bg-pastelYellow/25 p-5">
+              <p class="text-sm font-semibold">
+                <span class="lang-zh">增长复盘框架</span>
+                <span class="lang-en hidden">Growth retrospective framework</span>
+              </p>
+              <p class="mt-2 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">结构化问题定位瓶颈与下一步实验。</span>
+                <span class="lang-en hidden">Structured questions to identify bottlenecks and next experiments.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WRITING -->
+      <section id="writing" class="pb-6">
+        <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-9">
+          <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">WRITING</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+            <span class="lang-zh">深度随笔（示例）</span>
+            <span class="lang-en hidden">Deep essays (example)</span>
+          </h2>
+          <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+            <article class="rounded-3xl border border-deepBlue/10 bg-pastelGreen/25 p-5">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">AI 在增长中的角色：工具还是策略？</span>
+                <span class="lang-en hidden">AI in growth: tool or strategy?</span>
+              </h3>
+            </article>
+            <article class="rounded-3xl border border-deepBlue/10 bg-pastelPurple/20 p-5">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">私域闭环的关键：节奏与承接</span>
+                <span class="lang-en hidden">The core of a private-domain loop: cadence & handoffs</span>
+              </h3>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pb-10">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6">
+        <div class="border-t border-deepBlue/10 pt-6 text-xs sm:text-sm text-deepBlue/60 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <p>
+            <span class="lang-zh">© <span id="yearZh"></span> Sirius. 极简、专注、持续迭代。</span>
+            <span class="lang-en hidden">© <span id="yearEn"></span> Sirius. Minimal, focused, continuously iterated.</span>
+          </p>
+          <p>
+            <span class="lang-zh">仅保留 Sirius 名称与虚拟信息。</span>
+            <span class="lang-en hidden">Keeping only the Sirius name and virtual information.</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // 右上角：在 .lang-zh 与 .lang-en 元素之间切换显示（默认中文）
+      (function () {
+        const zhEls = Array.from(document.querySelectorAll(".lang-zh"));
+        const enEls = Array.from(document.querySelectorAll(".lang-en"));
+        const toggle = document.getElementById("langToggle");
+        const yearZh = document.getElementById("yearZh");
+        const yearEn = document.getElementById("yearEn");
+
+        const year = new Date().getFullYear();
+        if (yearZh) yearZh.textContent = String(year);
+        if (yearEn) yearEn.textContent = String(year);
+
+        function setLang(mode) {
+          const isZh = mode === "zh";
+          zhEls.forEach((el) => el.classList.toggle("hidden", !isZh));
+          enEls.forEach((el) => el.classList.toggle("hidden", isZh));
+
+          const langZhLabel = document.getElementById("langZhLabel");
+          const langEnLabel = document.getElementById("langEnLabel");
+          if (langZhLabel) langZhLabel.classList.toggle("hidden", !isZh);
+          if (langEnLabel) langEnLabel.classList.toggle("hidden", isZh);
+        }
+
+        toggle?.addEventListener("click", () => {
+          const isZhNow = !document.getElementById("langZhLabel").classList.contains("hidden");
+          setLang(isZhNow ? "en" : "zh");
+        });
+
+        setLang("zh");
+      })();
+    </script>
+  </body>
+</html>
+<!--
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Sirius | Personal Space</title>
+
+    <script>
+      // Tailwind CDN + pastel 调色板（淡色极简）
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              deepBlue: "#071023",
+              sirius: "#5AD7FF",
+              pastelGreen: "#F0FDF4",
+              pastelPurple: "#FAF5FF",
+              pastelYellow: "#FEFCE8",
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      /* 基于 JS 的 hidden 切换（兼容 Tailwind hidden 行为） */
+      .lang-en.hidden,
+      .lang-zh.hidden {
+        display: none;
+      }
+    </style>
+  </head>
+
+  <body class="min-h-screen bg-white text-deepBlue selection:bg-sirius/20 selection:text-deepBlue">
+    <header class="sticky top-0 z-40 border-b border-deepBlue/10 bg-white/80 backdrop-blur">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+        <a href="#home" class="flex items-center gap-2 min-w-0">
+          <span class="h-9 w-9 rounded-2xl bg-sirius/10 ring-1 ring-deepBlue/10 flex items-center justify-center">
+            <span class="text-sirius text-lg font-semibold" aria-hidden="true">★</span>
+          </span>
+          <span class="min-w-0">
+            <span class="block text-sm font-semibold truncate">Sirius</span>
+            <span class="block text-xs text-deepBlue/60 leading-tight">
+              <span class="lang-zh">个人主页</span>
+              <span class="lang-en hidden">Personal Space</span>
+            </span>
+          </span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 text-xs font-semibold tracking-wide uppercase">
+          <a href="#home" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">首页</span>
+            <span class="lang-en hidden">HOME</span>
+          </a>
+          <a href="#about" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">关于</span>
+            <span class="lang-en hidden">ABOUT</span>
+          </a>
+          <a href="#growth" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">增长</span>
+            <span class="lang-en hidden">GROWTH</span>
+          </a>
+          <a href="#private-domain" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">私域</span>
+            <span class="lang-en hidden">PRIVATE DOMAIN</span>
+          </a>
+          <a href="#tech" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">技术</span>
+            <span class="lang-en hidden">TECH</span>
+          </a>
+          <a href="#writing" class="hover:text-deepBlue/70 transition">
+            <span class="lang-zh">写作</span>
+            <span class="lang-en hidden">WRITING</span>
+          </a>
+        </nav>
+
+        <button
+          id="langToggle"
+          type="button"
+          class="shrink-0 rounded-full border border-deepBlue/15 bg-white px-3 py-1 text-xs font-semibold tracking-wide flex items-center gap-1"
+          aria-label="切换语言"
+        >
+          <span id="langZhLabel" class="lang-zh">ZH</span>
+          <span class="text-deepBlue/40" aria-hidden="true">/</span>
+          <span id="langEnLabel" class="lang-en hidden">EN</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 淡色块：极简强调层次（无重阴影） -->
+    <div aria-hidden="true" class="fixed inset-0 -z-10 pointer-events-none">
+      <div class="absolute -top-28 -left-28 h-72 w-72 rounded-full bg-pastelGreen/70 blur-3xl"></div>
+      <div class="absolute top-44 -right-24 h-80 w-80 rounded-full bg-pastelPurple/70 blur-3xl"></div>
+      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 h-96 w-[28rem] rounded-full bg-pastelYellow/60 blur-3xl"></div>
+    </div>
+
+    <main class="mx-auto max-w-5xl px-4 sm:px-6 py-10 sm:py-14 space-y-12">
+      <!-- HOME -->
+      <section id="home" class="pt-2">
+        <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-10">
+          <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">
+            <span class="lang-zh">Sirius (个人主页)</span>
+            <span class="lang-en hidden">Sirius (Personal Space)</span>
+          </p>
+
+          <h1 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight leading-tight">
+            <span class="lang-zh">全球增长黑客 & 私域实战家</span>
+            <span class="lang-en hidden">Global Growth Hacker & Private Domain Strategist</span>
+          </h1>
+
+          <p class="mt-4 text-base sm:text-lg text-deepBlue/70 leading-relaxed">
+            <span class="lang-zh">
+              致力于驾驭全渠道流量，通过 AI 驱动与私域闭环实现品牌规模化增长。
+            </span>
+            <span class="lang-en hidden">
+              Dedicated to mastering omni-channel traffic, achieving scalable growth through AI-driven workflows and private domain loops.
+            </span>
+          </p>
+
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="rounded-full border border-deepBlue/10 bg-pastelGreen/50 px-3 py-1 text-xs font-semibold text-deepBlue/80">
+              <span class="lang-zh">AI 驱动</span>
+              <span class="lang-en hidden">AI-driven</span>
+            </span>
+            <span class="rounded-full border border-deepBlue/10 bg-pastelPurple/50 px-3 py-1 text-xs font-semibold text-deepBlue/80">
+              <span class="lang-zh">私域闭环</span>
+              <span class="lang-en hidden">Private-domain loops</span>
+            </span>
+            <span class="rounded-full border border-deepBlue/10 bg-pastelYellow/60 px-3 py-1 text-xs font-semibold text-deepBlue/80">
+              <span class="lang-zh">全渠道增长</span>
+              <span class="lang-en hidden">Omni-channel growth</span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+          <div class="md:col-span-2 rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7">
+            <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">
+              <span class="lang-zh">关于 Sirius</span>
+              <span class="lang-en hidden">About Sirius</span>
+            </h2>
+            <p class="mt-4 text-deepBlue/70 leading-relaxed">
+              <span class="lang-zh">
+                Sirius 专注于驾驭全渠道流量，通过 AI 驱动与私域闭环实现品牌规模化增长。
+              </span>
+              <span class="lang-en hidden">
+                Sirius focuses on mastering omni-channel traffic through AI-driven workflows and private domain loops for scalable growth.
+              </span>
+            </p>
+            <p class="mt-3 text-deepBlue/70 leading-relaxed">
+              <span class="lang-zh">
+                经验来自多场景的策略拆解与验证：把增长假设落成可执行节奏，再用数据反馈持续迭代。
+              </span>
+              <span class="lang-en hidden">
+                Experience comes from decomposing and validating strategies across scenarios: turn growth hypotheses into executable cadence, then iterate with data feedback.
+              </span>
+            </p>
+          </div>
+
+          <aside class="rounded-3xl border border-deepBlue/10 bg-pastelGreen/40 px-5 sm:px-7 py-7">
+            <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">
+              <span class="lang-zh">标签</span>
+              <span class="lang-en hidden">Tags</span>
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">AI</span>
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">Private Domain</span>
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">Growth Ops</span>
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">Messaging</span>
+            </div>
+            <p class="mt-4 text-sm text-deepBlue/65 leading-relaxed">
+              <span class="lang-zh">极简框架让复杂增长变得可控。</span>
+              <span class="lang-en hidden">Minimal frameworks that make complex growth controllable.</span>
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- GROWTH / Experience Cards -->
+      <section id="growth">
+        <div class="flex items-end justify-between gap-4">
+          <div>
+            <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">GROWTH</p>
+            <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+              <span class="lang-zh">经验卡片</span>
+              <span class="lang-en hidden">Experience Cards</span>
+            </h2>
+          </div>
+          <p class="hidden sm:block text-sm text-deepBlue/60">
+            <span class="lang-zh">三个可复用的增长模型。</span>
+            <span class="lang-en hidden">Three reusable growth models.</span>
+          </p>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+          <article class="rounded-3xl border border-deepBlue/10 bg-white overflow-hidden">
+            <div class="h-24 bg-pastelGreen/60 border-b border-deepBlue/10"></div>
+            <div class="p-5 sm:p-6">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">某海外工具 App 从 0 到 1 裂变增长</span>
+                <span class="lang-en hidden">An overseas tool app exploded from 0 to 1</span>
+              </h3>
+              <p class="mt-3 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">从产品协作到裂变节奏的全链路设计。</span>
+                <span class="lang-en hidden">End-to-end design from product collaboration to viral cadence.</span>
+              </p>
+            </div>
+          </article>
+
+          <article class="rounded-3xl border border-deepBlue/10 bg-white overflow-hidden">
+            <div class="h-24 bg-pastelPurple/60 border-b border-deepBlue/10"></div>
+            <div class="p-5 sm:p-6">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">零售巨头百万级用户私域闭环模型</span>
+                <span class="lang-en hidden">A million-user private domain loop for retail</span>
+              </h3>
+              <p class="mt-3 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">让每一次触达都接入下一步转化。</span>
+                <span class="lang-en hidden">Route every touchpoint into the next conversion step.</span>
+              </p>
+            </div>
+          </article>
+
+          <article class="rounded-3xl border border-deepBlue/10 bg-white overflow-hidden">
+            <div class="h-24 bg-pastelYellow/70 border-b border-deepBlue/10"></div>
+            <div class="p-5 sm:p-6">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">深度随笔：对话行业大咖关于 AI 与增长的思考</span>
+                <span class="lang-en hidden">Deep essays: conversations about AI & growth thinking</span>
+              </h3>
+              <p class="mt-3 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">用对话结构化观点，让决策更清晰。</span>
+                <span class="lang-en hidden">Structure insights through dialogue for clearer decisions.</span>
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PRIVATE DOMAIN -->
+      <section id="private-domain">
+        <div class="rounded-3xl border border-deepBlue/10 bg-pastelPurple/25 px-5 sm:px-8 py-7 sm:py-9">
+          <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">PRIVATE DOMAIN</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+            <span class="lang-zh">私域闭环：让流量有回响</span>
+            <span class="lang-en hidden">Private-domain loops: make traffic respond</span>
+          </h2>
+          <p class="mt-4 text-deepBlue/70 leading-relaxed">
+            <span class="lang-zh">
+              通过 AI 驱动的内容节奏与承接链路，把“触达”转化为“持续关系”，最终落到稳定变现。
+            </span>
+            <span class="lang-en hidden">
+              AI-driven content cadence and conversion handoffs turn “touchpoints” into “ongoing relationships”, leading to stable monetization.
+            </span>
+          </p>
+        </div>
+      </section>
+
+      <!-- TECH -->
+      <section id="tech">
+        <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-9">
+          <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">TECH</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+            <span class="lang-zh">AI 驱动的增长工作流</span>
+            <span class="lang-en hidden">AI-driven growth workflows</span>
+          </h2>
+          <p class="mt-4 text-deepBlue/70 leading-relaxed">
+            <span class="lang-zh">
+              用 AI 工具把写作、选题、复盘与迭代拆成可执行步骤，并连接到私域闭环。
+            </span>
+            <span class="lang-en hidden">
+              Use AI tools to turn writing, ideation, retrospectives, and iteration into executable steps—connected to private-domain loops.
+            </span>
+          </p>
+
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+            <div class="rounded-3xl border border-deepBlue/10 bg-pastelGreen/25 p-5">
+              <p class="text-sm font-semibold">
+                <span class="lang-zh">增长人专属标题生成器</span>
+                <span class="lang-en hidden">Growth-oriented title generator</span>
+              </p>
+              <p class="mt-2 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">把主题转成可复制的标题备选。</span>
+                <span class="lang-en hidden">Turn topics into reusable title options.</span>
+              </p>
+            </div>
+            <div class="rounded-3xl border border-deepBlue/10 bg-pastelYellow/25 p-5">
+              <p class="text-sm font-semibold">
+                <span class="lang-zh">增长复盘框架</span>
+                <span class="lang-en hidden">Growth retrospective framework</span>
+              </p>
+              <p class="mt-2 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">结构化问题定位瓶颈与下一步实验。</span>
+                <span class="lang-en hidden">Structured questions to identify bottlenecks and next experiments.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WRITING -->
+      <section id="writing" class="pb-6">
+        <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-9">
+          <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">WRITING</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+            <span class="lang-zh">深度随笔（示例）</span>
+            <span class="lang-en hidden">Deep essays (example)</span>
+          </h2>
+          <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+            <article class="rounded-3xl border border-deepBlue/10 bg-pastelGreen/25 p-5">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">AI 在增长中的角色：工具还是策略？</span>
+                <span class="lang-en hidden">AI in growth: tool or strategy?</span>
+              </h3>
+            </article>
+            <article class="rounded-3xl border border-deepBlue/10 bg-pastelPurple/20 p-5">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">私域闭环的关键：节奏与承接</span>
+                <span class="lang-en hidden">The core of a private-domain loop: cadence & handoffs</span>
+              </h3>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pb-10">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6">
+        <div class="border-t border-deepBlue/10 pt-6 text-xs sm:text-sm text-deepBlue/60 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <p>
+            <span class="lang-zh">© <span id="yearZh"></span> Sirius. 极简、专注、持续迭代。</span>
+            <span class="lang-en hidden">© <span id="yearEn"></span> Sirius. Minimal, focused, continuously iterated.</span>
+          </p>
+          <p>
+            <span class="lang-zh">仅保留 Sirius 名称与虚拟信息。</span>
+            <span class="lang-en hidden">Keeping only the Sirius name and virtual information.</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // 右上角：在 .lang-zh 与 .lang-en 元素之间切换显示（默认中文）
+      (function () {
+        const zhEls = Array.from(document.querySelectorAll(".lang-zh"));
+        const enEls = Array.from(document.querySelectorAll(".lang-en"));
+        const toggle = document.getElementById("langToggle");
+        const yearZh = document.getElementById("yearZh");
+        const yearEn = document.getElementById("yearEn");
+
+        const year = new Date().getFullYear();
+        if (yearZh) yearZh.textContent = String(year);
+        if (yearEn) yearEn.textContent = String(year);
+
+        function setLang(mode) {
+          const isZh = mode === "zh";
+
+          zhEls.forEach((el) => el.classList.toggle("hidden", !isZh));
+          enEls.forEach((el) => el.classList.toggle("hidden", isZh));
+
+          const langZhLabel = document.getElementById("langZhLabel");
+          const langEnLabel = document.getElementById("langEnLabel");
+          if (langZhLabel) langZhLabel.classList.toggle("hidden", !isZh);
+          if (langEnLabel) langEnLabel.classList.toggle("hidden", isZh);
+        }
+
+        toggle?.addEventListener("click", () => {
+          const isZhNow = !document.getElementById("langZhLabel").classList.contains("hidden");
+          setLang(isZhNow ? "en" : "zh");
+        });
+
+        setLang("zh");
+      })();
+    </script>
+  </body>
+</html>
+
+-->
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Sirius | Personal Space</title>
+
+    <script>
+      // Tailwind CDN + pastel 调色板（极简淡色）
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              deepBlue: "#071023",
+              sirius: "#5AD7FF",
+              starlight: "#F5F7FF",
+              pastelGreen: "#F0FDF4",
+              pastelPurple: "#FAF5FF",
+              pastelYellow: "#FEFCE8",
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      .lang-en.hidden,
+      .lang-zh.hidden {
+        display: none;
+      }
+    </style>
+  </head>
+
+  <body class="min-h-screen bg-white text-deepBlue selection:bg-sirius/25 selection:text-deepBlue">
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-40 border-b border-deepBlue/10 bg-white/80 backdrop-blur">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+        <a href="#home" class="flex items-center gap-2 min-w-0">
+          <span class="h-9 w-9 rounded-2xl bg-sirius/10 ring-1 ring-deepBlue/10 flex items-center justify-center">
+            <span class="text-sirius text-lg font-semibold" aria-hidden="true">★</span>
+          </span>
+          <span class="min-w-0">
+            <span class="block text-sm font-semibold truncate">Sirius</span>
+            <span class="block text-xs text-deepBlue/60 leading-tight">
+              <span class="lang-zh">个人主页</span>
+              <span class="lang-en hidden">Personal Space</span>
+            </span>
+          </span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 text-xs font-semibold tracking-wide uppercase">
+          <a href="#home" class="group hover:text-deepBlue/80 transition">
+            <span class="lang-zh">首页</span>
+            <span class="lang-en hidden">HOME</span>
+          </a>
+          <a href="#about" class="group hover:text-deepBlue/80 transition">
+            <span class="lang-zh">关于</span>
+            <span class="lang-en hidden">ABOUT</span>
+          </a>
+          <a href="#growth" class="group hover:text-deepBlue/80 transition">
+            <span class="lang-zh">增长</span>
+            <span class="lang-en hidden">GROWTH</span>
+          </a>
+          <a href="#private-domain" class="group hover:text-deepBlue/80 transition">
+            <span class="lang-zh">私域</span>
+            <span class="lang-en hidden">PRIVATE DOMAIN</span>
+          </a>
+          <a href="#tech" class="group hover:text-deepBlue/80 transition">
+            <span class="lang-zh">技术</span>
+            <span class="lang-en hidden">TECH</span>
+          </a>
+          <a href="#writing" class="group hover:text-deepBlue/80 transition">
+            <span class="lang-zh">写作</span>
+            <span class="lang-en hidden">WRITING</span>
+          </a>
+        </nav>
+
+        <button
+          id="langToggle"
+          type="button"
+          class="shrink-0 rounded-full border border-deepBlue/15 bg-white px-3 py-1 text-xs font-semibold tracking-wide flex items-center gap-1"
+          aria-label="切换语言"
+        >
+          <span id="langZhLabel" class="lang-zh">ZH</span>
+          <span class="text-deepBlue/40" aria-hidden="true">/</span>
+          <span id="langEnLabel" class="lang-en hidden">EN</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Pastel accent backgrounds (淡色块) -->
+    <div aria-hidden="true" class="fixed inset-0 -z-10 pointer-events-none">
+      <div
+        class="absolute -top-24 -left-24 h-72 w-72 rounded-full bg-pastelGreen/60 blur-2xl"
+      ></div>
+      <div
+        class="absolute top-40 -right-20 h-80 w-80 rounded-full bg-pastelPurple/60 blur-2xl"
+      ></div>
+      <div
+        class="absolute bottom-0 left-1/2 -translate-x-1/2 h-96 w-[28rem] rounded-full bg-pastelYellow/50 blur-2xl"
+      ></div>
+    </div>
+
+    <main class="mx-auto max-w-5xl px-4 sm:px-6 py-10 sm:py-14 space-y-12">
+      <!-- HOME -->
+      <section id="home" class="pt-2">
+        <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-10">
+          <div class="flex flex-col lg:flex-row gap-8 lg:items-start lg:justify-between">
+            <div class="max-w-xl">
+              <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">
+                <span class="lang-zh">Sirius | Sirius (个人主页)</span>
+                <span class="lang-en hidden">Sirius | Sirius (Personal Space)</span>
+              </p>
+              <h1 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight">
+                <span class="lang-zh">全球增长黑客 & 私域实战家</span>
+                <span class="lang-en hidden">Global Growth Hacker & Private Domain Strategist</span>
+              </h1>
+              <p class="mt-4 text-base sm:text-lg text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">
+                  致力于驾驭全渠道流量，通过 AI 驱动与私域闭环实现品牌规模化增长。
+                </span>
+                <span class="lang-en hidden">
+                  Dedicated to mastering omni-channel traffic, achieving scalable growth through AI-driven workflows and private domain loops.
+                </span>
+              </p>
+
+              <div class="mt-6 flex flex-wrap gap-2">
+                <span class="inline-flex items-center rounded-full border border-deepBlue/10 bg-pastelGreen/50 px-3 py-1 text-xs font-semibold text-deepBlue/80">
+                  <span class="lang-zh">AI 驱动</span>
+                  <span class="lang-en hidden">AI-driven</span>
+                </span>
+                <span class="inline-flex items-center rounded-full border border-deepBlue/10 bg-pastelPurple/50 px-3 py-1 text-xs font-semibold text-deepBlue/80">
+                  <span class="lang-zh">私域闭环</span>
+                  <span class="lang-en hidden">Private-domain loops</span>
+                </span>
+                <span class="inline-flex items-center rounded-full border border-deepBlue/10 bg-pastelYellow/60 px-3 py-1 text-xs font-semibold text-deepBlue/80">
+                  <span class="lang-zh">全渠道增长</span>
+                  <span class="lang-en hidden">Omni-channel growth</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="lg:min-w-[320px] max-w-[420px]">
+              <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 py-5">
+                <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">
+                  <span class="lang-zh">方向</span>
+                  <span class="lang-en hidden">Focus</span>
+                </p>
+                <ul class="mt-4 space-y-3 text-sm">
+                  <li class="flex items-start gap-3">
+                    <span class="mt-1.5 h-2.5 w-2.5 rounded-full bg-sirius/60" aria-hidden="true"></span>
+                    <div>
+                      <p class="font-semibold">
+                        <span class="lang-zh">增长策略与执行</span>
+                        <span class="lang-en hidden">Growth strategy & execution</span>
+                      </p>
+                      <p class="text-deepBlue/65 text-sm">
+                        <span class="lang-zh">把想法落成可验证的流程。</span>
+                        <span class="lang-en hidden">Turn ideas into testable systems.</span>
+                      </p>
+                    </div>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <span class="mt-1.5 h-2.5 w-2.5 rounded-full bg-sirius/60" aria-hidden="true"></span>
+                    <div>
+                      <p class="font-semibold">
+                        <span class="lang-zh">私域闭环运营</span>
+                        <span class="lang-en hidden">Private-domain operations</span>
+                      </p>
+                      <p class="text-deepBlue/65 text-sm">
+                        <span class="lang-zh">从流量到变现的稳定回路。</span>
+                        <span class="lang-en hidden">Stable loops from traffic to monetization.</span>
+                      </p>
+                    </div>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <span class="mt-1.5 h-2.5 w-2.5 rounded-full bg-sirius/60" aria-hidden="true"></span>
+                    <div>
+                      <p class="font-semibold">
+                        <span class="lang-zh">AI 工作流重构</span>
+                        <span class="lang-en hidden">AI workflow redesign</span>
+                      </p>
+                      <p class="text-deepBlue/65 text-sm">
+                        <span class="lang-zh">用工具把效率变成结果。</span>
+                        <span class="lang-en hidden">Make efficiency measurable.</span>
+                      </p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+          <div class="md:col-span-2 rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7">
+            <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">
+              <span class="lang-zh">ABOUT</span>
+              <span class="lang-en hidden">ABOUT</span>
+            </p>
+            <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+              <span class="lang-zh">关于 Sirius</span>
+              <span class="lang-en hidden">About Sirius</span>
+            </h2>
+            <p class="mt-4 text-deepBlue/70 leading-relaxed">
+              <span class="lang-zh">
+                Sirius 专注于驾驭全渠道流量，通过 AI 驱动与私域闭环实现品牌规模化增长。
+              </span>
+              <span class="lang-en hidden">
+                Sirius is dedicated to mastering omni-channel traffic, achieving scalable growth through AI-driven workflows and private domain loops.
+              </span>
+            </p>
+            <p class="mt-3 text-deepBlue/70 leading-relaxed">
+              <span class="lang-zh">
+                经验来自多场景的策略拆解与验证：从增长假设到执行节奏，再到数据反馈的迭代。
+              </span>
+              <span class="lang-en hidden">
+                Experience comes from real-world strategy decomposition and validation: from growth hypotheses to execution cadence, then iterative improvement powered by data feedback.
+              </span>
+            </p>
+          </div>
+
+          <div class="rounded-3xl border border-deepBlue/10 bg-pastelGreen/40 px-5 sm:px-7 py-7">
+            <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">
+              <span class="lang-zh">标签</span>
+              <span class="lang-en hidden">Tags</span>
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">AI</span>
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">Private Domain</span>
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">Growth Ops</span>
+              <span class="rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 text-xs font-semibold text-deepBlue/80">Messaging</span>
+            </div>
+            <p class="mt-4 text-sm text-deepBlue/65 leading-relaxed">
+              <span class="lang-zh">用极简框架让复杂增长变得可控。</span>
+              <span class="lang-en hidden">Minimal frameworks that make complex growth controllable.</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- GROWTH + Experience Cards -->
+      <section id="growth">
+        <div class="flex items-end justify-between gap-4">
+          <div>
+            <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">GROWTH</p>
+            <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+              <span class="lang-zh">经验卡片</span>
+              <span class="lang-en hidden">Experience Cards</span>
+            </h2>
+          </div>
+          <p class="hidden sm:block text-sm text-deepBlue/60">
+            <span class="lang-zh">三个可复用的增长模型。</span>
+            <span class="lang-en hidden">Three reusable growth models.</span>
+          </p>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+          <!-- Card 1 -->
+          <article class="rounded-3xl border border-deepBlue/10 bg-white overflow-hidden">
+            <div class="h-24 bg-pastelGreen/60 border-b border-deepBlue/10"></div>
+            <div class="p-5 sm:p-6">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">某海外工具 App 从 0 到 1 裂变增长</span>
+                <span class="lang-en hidden">An overseas tool app exploded from 0 to 1</span>
+              </h3>
+              <p class="mt-3 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">增长引擎来自清晰的协作模型与可验证的节奏。</span>
+                <span class="lang-en hidden">Powered by clear collaboration and testable execution cadence.</span>
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="text-xs rounded-full bg-pastelGreen/40 border border-deepBlue/10 px-3 py-1 font-semibold text-deepBlue/80">
+                  <span class="lang-zh">裂变</span>
+                  <span class="lang-en hidden">Viral</span>
+                </span>
+                <span class="text-xs rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 font-semibold text-deepBlue/80">
+                  <span class="lang-zh">冷启动</span>
+                  <span class="lang-en hidden">0→1</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="rounded-3xl border border-deepBlue/10 bg-white overflow-hidden">
+            <div class="h-24 bg-pastelPurple/60 border-b border-deepBlue/10"></div>
+            <div class="p-5 sm:p-6">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">零售巨头百万级用户私域闭环模型</span>
+                <span class="lang-en hidden">A million-user private domain loop for retail</span>
+              </h3>
+              <p class="mt-3 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">把每一份流量都接入下一步转化，让闭环持续回响。</span>
+                <span class="lang-en hidden">Route every traffic touchpoint to the next conversion step.</span>
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="text-xs rounded-full bg-pastelPurple/40 border border-deepBlue/10 px-3 py-1 font-semibold text-deepBlue/80">
+                  <span class="lang-zh">私域闭环</span>
+                  <span class="lang-en hidden">Private-domain loop</span>
+                </span>
+                <span class="text-xs rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 font-semibold text-deepBlue/80">
+                  <span class="lang-zh">增长运维</span>
+                  <span class="lang-en hidden">Growth ops</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="rounded-3xl border border-deepBlue/10 bg-white overflow-hidden">
+            <div class="h-24 bg-pastelYellow/70 border-b border-deepBlue/10"></div>
+            <div class="p-5 sm:p-6">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">深度随笔：对话行业大咖关于 AI 与增长的思考</span>
+                <span class="lang-en hidden">Deep essays: conversations about AI & growth thinking</span>
+              </h3>
+              <p class="mt-3 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">用对话把复杂问题结构化，让决策更有方向。</span>
+                <span class="lang-en hidden">Structure complexity through dialogue for sharper decisions.</span>
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="text-xs rounded-full bg-pastelYellow/45 border border-deepBlue/10 px-3 py-1 font-semibold text-deepBlue/80">
+                  <span class="lang-zh">写作</span>
+                  <span class="lang-en hidden">Writing</span>
+                </span>
+                <span class="text-xs rounded-full bg-white/70 border border-deepBlue/10 px-3 py-1 font-semibold text-deepBlue/80">
+                  <span class="lang-zh">行业洞察</span>
+                  <span class="lang-en hidden">Insights</span>
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PRIVATE DOMAIN -->
+      <section id="private-domain">
+        <div class="rounded-3xl border border-deepBlue/10 bg-pastelPurple/25 px-5 sm:px-8 py-7 sm:py-9">
+          <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-6">
+            <div class="max-w-2xl">
+              <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">
+                PRIVATE DOMAIN
+              </p>
+              <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+                <span class="lang-zh">私域闭环：让流量有回响</span>
+                <span class="lang-en hidden">Private domain loops: make traffic respond</span>
+              </h2>
+              <p class="mt-4 text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">
+                  通过 AI 驱动的内容节奏与承接链路，把“触达”转化为“持续关系”，最终落到稳定变现。
+                </span>
+                <span class="lang-en hidden">
+                  AI-driven content cadence and conversion handoffs turn “touchpoints” into “ongoing relationships”, leading to stable monetization.
+                </span>
+              </p>
+            </div>
+
+            <div class="md:min-w-[320px] rounded-3xl bg-white/70 border border-deepBlue/10 p-5 sm:p-6">
+              <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">
+                <span class="lang-zh">闭环要素</span>
+                <span class="lang-en hidden">Loop elements</span>
+              </p>
+              <ul class="mt-4 space-y-3 text-sm">
+                <li class="flex items-start gap-3">
+                  <span class="mt-1.5 h-2.5 w-2.5 rounded-full bg-sirius/60" aria-hidden="true"></span>
+                  <span class="text-deepBlue/70">
+                    <span class="lang-zh">内容：持续更新与可复制结构</span>
+                    <span class="lang-en hidden">Content: repeatable structures with consistent updates</span>
+                  </span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-1.5 h-2.5 w-2.5 rounded-full bg-sirius/60" aria-hidden="true"></span>
+                  <span class="text-deepBlue/70">
+                    <span class="lang-zh">触达：高效率的私域承接链路</span>
+                    <span class="lang-en hidden">Handoffs: high-efficiency private-domain pathways</span>
+                  </span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-1.5 h-2.5 w-2.5 rounded-full bg-sirius/60" aria-hidden="true"></span>
+                  <span class="text-deepBlue/70">
+                    <span class="lang-zh">迭代：用数据反馈持续优化</span>
+                    <span class="lang-en hidden">Iteration: data feedback for continuous improvement</span>
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TECH -->
+      <section id="tech">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6">
+          <div class="lg:col-span-2 rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-9">
+            <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">TECH</p>
+            <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+              <span class="lang-zh">AI 驱动的增长工作台（示例）</span>
+              <span class="lang-en hidden">AI-driven growth workspace (example)</span>
+            </h2>
+            <p class="mt-4 text-deepBlue/70 leading-relaxed">
+              <span class="lang-zh">
+                使用 AI 工具把“写作、选题、复盘、迭代”拆成可执行的步骤，并把每一步连接到私域闭环。
+              </span>
+              <span class="lang-en hidden">
+                Use AI to break down writing, ideation, retrospectives, and iteration into executable steps, then connect each step to the private-domain loop.
+              </span>
+            </p>
+
+            <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="rounded-2xl border border-deepBlue/10 bg-pastelGreen/35 p-4">
+                <p class="text-sm font-semibold">
+                  <span class="lang-zh">标题生成器</span>
+                  <span class="lang-en hidden">Title generator</span>
+                </p>
+                <p class="mt-2 text-sm text-deepBlue/70">
+                  <span class="lang-zh">把主题转成可复制的标题备选。</span>
+                  <span class="lang-en hidden">Turn topics into reusable title options.</span>
+                </p>
+              </div>
+              <div class="rounded-2xl border border-deepBlue/10 bg-pastelPurple/30 p-4">
+                <p class="text-sm font-semibold">
+                  <span class="lang-zh">增长复盘</span>
+                  <span class="lang-en hidden">Growth retrospective</span>
+                </p>
+                <p class="mt-2 text-sm text-deepBlue/70">
+                  <span class="lang-zh">用结构化问题找到下一步实验。</span>
+                  <span class="lang-en hidden">Find the next experiment using structured questions.</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-3xl border border-deepBlue/10 bg-pastelYellow/35 px-5 sm:px-7 py-7">
+            <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">
+              <span class="lang-zh">提醒</span>
+              <span class="lang-en hidden">Note</span>
+            </p>
+            <p class="mt-3 text-sm text-deepBlue/70 leading-relaxed">
+              <span class="lang-zh">极简并不等于空白：每一次迭代都需要证据。</span>
+              <span class="lang-en hidden">Minimal doesn’t mean empty: every iteration needs evidence.</span>
+            </p>
+            <div class="mt-5 h-px bg-deepBlue/10"></div>
+            <p class="mt-4 text-sm font-semibold">
+              <span class="lang-zh">Sirius 的工作方式</span>
+              <span class="lang-en hidden">How Sirius works</span>
+            </p>
+            <ul class="mt-3 space-y-2 text-sm text-deepBlue/70">
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-sirius/70" aria-hidden="true"></span><span class="lang-zh">输入</span><span class="lang-en hidden">Input</span></li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-sirius/70" aria-hidden="true"></span><span class="lang-zh">约束</span><span class="lang-en hidden">Constraints</span></li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-sirius/70" aria-hidden="true"></span><span class="lang-zh">输出</span><span class="lang-en hidden">Output</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- WRITING -->
+      <section id="writing" class="pb-6">
+        <div class="rounded-3xl border border-deepBlue/10 bg-white px-5 sm:px-8 py-7 sm:py-9">
+          <div class="flex items-end justify-between gap-4">
+            <div>
+              <p class="text-xs font-semibold tracking-wide text-deepBlue/60 uppercase">WRITING</p>
+              <h2 class="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
+                <span class="lang-zh">深度随笔（示例）</span>
+                <span class="lang-en hidden">Deep essays (example)</span>
+              </h2>
+            </div>
+            <p class="hidden sm:block text-sm text-deepBlue/60">
+              <span class="lang-zh">不讲噱头，只讲结构与判断。</span>
+              <span class="lang-en hidden">No hype. Just structure and judgment.</span>
+            </p>
+          </div>
+
+          <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+            <article class="rounded-3xl border border-deepBlue/10 bg-pastelGreen/25 p-5 sm:p-6">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">AI 在增长中的角色：工具还是策略？</span>
+                <span class="lang-en hidden">AI in growth: tool or strategy?</span>
+              </h3>
+              <p class="mt-3 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">当输出可验证，AI 就能把策略执行拉直。</span>
+                <span class="lang-en hidden">When outputs are testable, AI straightens strategy execution.</span>
+              </p>
+            </article>
+
+            <article class="rounded-3xl border border-deepBlue/10 bg-pastelPurple/20 p-5 sm:p-6">
+              <h3 class="text-lg font-semibold tracking-tight">
+                <span class="lang-zh">私域闭环的关键：节奏与承接</span>
+                <span class="lang-en hidden">The core of a private-domain loop: cadence & handoffs</span>
+              </h3>
+              <p class="mt-3 text-sm text-deepBlue/70 leading-relaxed">
+                <span class="lang-zh">把“下一步”设计得足够简单，转化自然发生。</span>
+                <span class="lang-en hidden">Design the next step to be simple; conversion follows.</span>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pb-10">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6">
+        <div class="border-t border-deepBlue/10 pt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <p class="text-xs sm:text-sm text-deepBlue/60">
+            <span class="lang-zh">© </span>
+            <span class="lang-zh" id="yearZh"></span>
+            <span class="lang-zh"> Sirius. 极简、专注、持续迭代。</span>
+            <span class="lang-en hidden">© </span>
+            <span class="lang-en hidden" id="yearEn"></span>
+            <span class="lang-en hidden"> Sirius. Minimal, focused, continuously iterated.</span>
+          </p>
+          <p class="text-xs sm:text-sm text-deepBlue/60">
+            <span class="lang-zh">只保留 Sirius 的名字与虚拟信息。</span>
+            <span class="lang-en hidden">Keeping only Sirius and virtual placeholders.</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // 右上角切换：在 .lang-zh 与 .lang-en 之间切换显示
+      (function () {
+        const zhEls = Array.from(document.querySelectorAll(".lang-zh"));
+        const enEls = Array.from(document.querySelectorAll(".lang-en"));
+        const toggle = document.getElementById("langToggle");
+        const year = new Date().getFullYear();
+        const yearZh = document.getElementById("yearZh");
+        const yearEn = document.getElementById("yearEn");
+        if (yearZh) yearZh.textContent = year;
+        if (yearEn) yearEn.textContent = year;
+
+        function setLang(mode) {
+          const isZh = mode === "zh";
+
+          zhEls.forEach((el) => el.classList.toggle("hidden", !isZh));
+          enEls.forEach((el) => el.classList.toggle("hidden", isZh));
+
+          // Toggle button label: ZH 显示 / EN 显示
+          const langZhLabel = document.getElementById("langZhLabel");
+          const langEnLabel = document.getElementById("langEnLabel");
+          if (langZhLabel) langZhLabel.classList.toggle("hidden", !isZh);
+          if (langEnLabel) langEnLabel.classList.toggle("hidden", isZh);
+        }
+
+        toggle?.addEventListener("click", () => {
+          const isZh = document.getElementById("langZhLabel") && !document.getElementById("langZhLabel").classList.contains("hidden");
+          setLang(isZh ? "en" : "zh");
+        });
+
+        // 默认显示中文
+        setLang("zh");
+      })();
+    </script>
+  </body>
+</html>
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
     <title>Sirius | 个人网站</title>
 
     <script>
@@ -54,7 +1880,7 @@
             <div class="min-w-0">
               <p class="text-xs sm:text-sm text-deepBlue/70">Sirius / 个人主页</p>
               <h1 class="text-lg sm:text-xl font-semibold tracking-tight truncate">
-                Sirius（Sisi）
+                Sirius
               </h1>
             </div>
           </div>
@@ -229,16 +2055,16 @@
       <footer class="pt-10 border-t border-deepBlue/10">
         <section class="rounded-3xl border border-deepBlue/10 bg-white/80 backdrop-blur p-6 sm:p-8 shadow-glow">
           <p class="text-xs sm:text-sm text-deepBlue/70 tracking-wide">联系我</p>
-          <h3 class="mt-2 text-xl sm:text-2xl font-semibold tracking-tight">WeChat</h3>
+          <h3 class="mt-2 text-xl sm:text-2xl font-semibold tracking-tight">Sirius</h3>
           <div class="mt-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
             <p class="text-sm text-deepBlue/75">
-              微信号：<span class="text-deepBlue/95 font-medium">{{你的微信号}}</span>
+              Sirius
             </p>
           </div>
         </section>
 
         <p class="mt-6 text-xs sm:text-sm text-deepBlue/55">
-          © <span id="year"></span> Sirius（Sisi）. 极简、专注、持续迭代。
+          © <span id="year"></span> Sirius. 极简、专注、持续迭代。
         </p>
       </footer>
     </div>
